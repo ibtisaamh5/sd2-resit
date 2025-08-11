@@ -16,5 +16,4 @@ Prepared by: Ibtisaam Hussein
 - MySQL init script (db/init.sql) with sample entries including Ibtisaam Hussein
 - Docker/Docker Compose files
 
-## Academic integrity
- Ibtisaam Hussein.
+
